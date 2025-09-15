@@ -23,7 +23,7 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <url-репозитория>
+git clone https://github.com/post-kserks/go_final_project.git
 cd go_final_project
 ```
 
