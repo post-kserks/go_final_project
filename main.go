@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"os"
 
-	"go_final_project/pkg/api" // Добавь этот импорт
+	"go_final_project/pkg/api" 
 	"go_final_project/pkg/db"
 )
 
@@ -20,7 +20,7 @@ func main() {
 		log.Fatal("Ошибка инициализации БД:", err)
 	}
 
-	api.Init() // Инициализация API обработчиков
+	api.Init() 
 
 	port := getPort()
 	webDir := "./web"
